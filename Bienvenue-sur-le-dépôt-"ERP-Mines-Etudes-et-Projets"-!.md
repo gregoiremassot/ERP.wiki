@@ -10,12 +10,12 @@ En quelques mots, une Junior-Entreprise est une association loi 1901 à but éco
 
 L'ensemble des Junior-entreprises de France sont réunies autour de la CNJE dont le rôle est de réglementer, certifier et promouvoir l'image des Junior-Entreprises.
 
-## Quels langages ont été utilisés ?
+## Avec quels outils ?
 
 J'ai codé à la main avec PHP/HTML/SQL. Le site est ensuite envoyé sur un serveur Apache par FTP. Il est connecté à une BDD MySQL préalablement configurée par un script SQL.
 
 J'ai de plus utilisé le FrameWork Twitter Bootstrap pour faciliter le travail sur le design.
 
-## Pour quelle occasion ?
+## A quelle occasion ?
 
 Ce site web a été codé à l'été 2014 pour MEP dans le but de faciliter le travail du mandat 2014-2015.
