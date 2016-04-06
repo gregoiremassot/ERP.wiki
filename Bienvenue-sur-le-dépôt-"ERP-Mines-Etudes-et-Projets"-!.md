@@ -1,7 +1,5 @@
 ![](https://github.com/gregoiremassot/ERP-Mines-Etudes-et-Projets/blob/master/Screenshots/Screenshot_1.PNG)
 
-Bonjour et bienvenue sur le dépôt "ERP-Mines-Etudes-et-Projets" !
-
 ## C'est quoi ?
 
 Il s'agit d'un petit site web servant à faciliter le suivi des études à MEP, la Junior-Entreprise de l'École des Mines de Saint-Étienne (mep-je.fr).
