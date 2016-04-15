@@ -1,4 +1,4 @@
-# Essayer l'ERP : [http://mep-je.fr/ERP2/](lien)
+# Essayer l'ERP : [lien](http://mep-je.fr/ERP2/)
 login : gregoire.massot
 
 mot de passe : gregoire.massot
