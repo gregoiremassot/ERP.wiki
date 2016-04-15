@@ -1,3 +1,6 @@
+# Try the ERP : [lien](http://mep-je.fr/ERP2/)
+*login : gregoire.massot
+*mot de passe : gregoire.massot
 ![](https://github.com/gregoiremassot/ERP-Mines-Etudes-et-Projets/blob/master/Screenshots/Screenshot_1.PNG)
 
 ## What is it ?
