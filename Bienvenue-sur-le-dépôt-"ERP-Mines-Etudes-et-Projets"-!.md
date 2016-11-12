@@ -1,4 +1,4 @@
-# Essayer l'ERP : [lien](http://mep-je.fr/ERP2/)
+# Essayer l'ERP : [lien](http://gregoire-massot.com/ERP/)
 * login : gregoire.massot
 * mot de passe : gregoire.massot
 ![](https://github.com/gregoiremassot/ERP-Mines-Etudes-et-Projets/blob/master/Screenshots/Screenshot_1.PNG)
